@@ -1,0 +1,30 @@
+﻿@page "/ExamplePage1"
+@using System.ComponentModel.DataAnnotations
+
+<h3>Example 1</h3>
+<p>Each tab has a component that contains a grid. Tab 2 draws all columns on top of each other. </p>
+
+<FluentTabs ActiveTabId="tab-1">
+    <FluentTab Id="tab-1">
+        <Header>
+            <FluentIcon Value="@(new Icons.Regular.Size16.LeafOne())" />
+            Tab1
+        </Header>
+        <Content>
+            <ExampleGrid />
+        </Content>
+    </FluentTab>
+    <FluentTab Id="tab-2">
+        <Header>
+            <FluentIcon Value="@(new Icons.Regular.Size16.LeafTwo())" Color="@Color.Success" />
+            Tab2
+        </Header>
+        <Content>
+            <ExampleGrid />
+        </Content>
+    </FluentTab>
+</FluentTabs>
+
+@code {
+
+}
